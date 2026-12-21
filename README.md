@@ -138,3 +138,24 @@ Menu → **Instalar app**.
 ## Aviso
 
 Feito por torcedor. Brasão estilizado — **não** é o escudo oficial do SEP.
+
+
+## Alerta e painel de Ingressos (21/12/2026)
+
+- **Banner no topo**: aparece só quando `status` é `aberta` (venda para o público geral aberta), com botão para https://www.ingressospalmeiras.com.br.
+- **Painel "Alerta de Ingressos"** na Home: status atual, próximo jogo como mandante (competição, data, horário, estádio, abertura geral), cronograma de vendas (pré-venda Avanti e venda geral), setores e valores, regras oficiais, próximos jogos como mandante, botões para ativar e testar notificação do navegador/PWA, links oficiais.
+- **Notificação**: ao ativar, o app avisa localmente quando detectar a mudança para `aberta` (verifica ao abrir, ao voltar para a aba e a cada 15 minutos com o app aberto).
+
+### Arquivo de dados para a rotina diária
+
+`public/data/ingressos.json` (publicado em https://guilh-abc.github.io/palmeiras-hub/data/ingressos.json).
+
+Campos: `status` (`aberta`, `anunciada`, `esgotada`, `aguardando`), `jogo`, `competicao`, `data_jogo`, `horario_jogo`, `estadio`, `abertura_publico_geral`, `link_compra`, `link_oficial`, `resumo`, `atualizado_em`, `fontes`, `cronograma` (`publicado`, `observacao`, `pre_venda_avanti`, `venda_publico_geral`, `ultimo_cronograma_publicado`), `setores_valores` (`divulgados`, `mensagem`, `itens` com `setor`, `inteira`, `meia`), `regras` (`titulo`, `texto`, `fonte`) e `proximos_mandante`.
+
+Comandos:
+
+- `npm run ingressos:coletar`: lê a página oficial de ingressos e lista os próximos jogos e o cronograma de pré-venda Avanti publicado, sem alterar o JSON.
+- `npm run ingressos:validar`: confere o JSON.
+- `node scripts/ingressos.mjs status <aberta|anunciada|esgotada|aguardando> [--resumo "texto"]`: troca o status e atualiza `atualizado_em`.
+
+Depois de alterar o JSON, gere o build e publique no branch `gh-pages`.

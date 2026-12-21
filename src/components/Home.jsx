@@ -11,6 +11,7 @@ import StoriesCard from './StoriesCard'
 import StreakBadge from './StreakBadge'
 import MatchDossier from './MatchDossier'
 import SeasonPanel from './SeasonPanel'
+import IngressosDashboard from './IngressosDashboard'
 import { formatDate, formatDateTime, scoreLine, matchTitle } from '../utils/format'
 import { formationLabel } from '../utils/formation'
 import { matchDedupeKey } from '../utils/matchKey'
@@ -52,6 +53,7 @@ export default function Home({
   homeBlocks = DEFAULT_HOME_BLOCKS,
   onOpenTorcida,
   onOpenJogos,
+  ingressos,
 }) {
   void favoriteIds // favoritos ficam na aba Time — Home lean
 
@@ -378,6 +380,10 @@ export default function Home({
           <span aria-hidden="true">📲</span> Compartilhar
         </button>
       </nav>
+
+      <div className="home-block home-block--ingressos">
+        <IngressosDashboard ingressos={ingressos} />
+      </div>
 
       <div className="home-engage home-engage--compact">
         <StreakBadge compact />

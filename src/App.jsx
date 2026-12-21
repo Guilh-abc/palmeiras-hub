@@ -12,6 +12,8 @@ import Competitions from './components/Competitions'
 import News from './components/News'
 import Torcida from './components/Torcida'
 import MatchDayBanner from './components/MatchDayBanner'
+import IngressosBanner from './components/IngressosBanner'
+import { useIngressos } from './hooks/useIngressos'
 import NewsTicker from './components/NewsTicker'
 import Preferences from './components/Preferences'
 import FeedbackButton from './components/FeedbackButton'
@@ -75,6 +77,7 @@ export default function App() {
   const [prefsOpen, setPrefsOpen] = useState(false)
   const { data, loading, error, reload } = useHubData()
   const liveMatch = useLiveMatch(data)
+  const ingressos = useIngressos()
   const [confetti, setConfetti] = useState(false)
   const [parallax, setParallax] = useState(0)
 
@@ -220,6 +223,7 @@ export default function App() {
 
       {data?.news?.length > 0 && <NewsTicker news={data.news} />}
       {matchDay && <MatchDayBanner matchTitle={todayTitle} />}
+      <IngressosBanner dados={ingressos.dados} />
 
       <main className="main main--tab-fade" key={tab}>
         {loading && !data && <Loading />}
@@ -242,6 +246,7 @@ export default function App() {
                 matchDay={matchDay}
                 stadiumActive={stadiumActive}
                 liveMatch={liveMatch}
+                ingressos={ingressos}
                 favoriteIds={prefs.favoritePlayerIds}
                 homeBlocks={prefs.homeBlocks}
                 onOpenTorcida={() => selectTab('torcida')}

@@ -8016,3 +8016,218 @@ html[data-font-size='large'] {
     -webkit-backdrop-filter: none;
   }
 }
+
+/* Ingressos: alerta de venda geral e painel (21/12/2026) */
+.ingressos-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0.15rem 0 0.55rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #00a651 0%, #006437 55%, #004d2c 100%);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 10px 26px rgba(0, 166, 81, 0.35);
+  animation: ingressosPulso 2.2s ease-in-out infinite;
+}
+@keyframes ingressosPulso {
+  0%, 100% { box-shadow: 0 10px 26px rgba(0, 166, 81, 0.35); }
+  50% { box-shadow: 0 10px 30px rgba(255, 255, 255, 0.35), 0 0 0 3px rgba(255, 255, 255, 0.25); }
+}
+.ingressos-banner__icone { font-size: 1.5rem; }
+.ingressos-banner__texto { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.ingressos-banner__texto strong { font-size: 0.92rem; letter-spacing: 0.01em; }
+.ingressos-banner__texto span { font-size: 0.78rem; opacity: 0.92; }
+.ingressos-banner__btn {
+  flex-shrink: 0;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #006437;
+  font-weight: 800;
+  font-size: 0.82rem;
+  text-decoration: none;
+}
+
+.ingressos-card {
+  padding: 1rem 1rem 0.9rem;
+  color: var(--ink);
+  background: #fff;
+}
+.ingressos-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.ingressos-card__eyebrow {
+  margin: 0 0 0.15rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted-quiet, #4a5c52);
+}
+.ingressos-card__titulo {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #004d2c;
+}
+.ingressos-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.ingressos-status__ponto { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.ingressos-status--aguardando { background: #eef3f0; color: #3d4f45; border-color: rgba(0, 77, 42, 0.15); }
+.ingressos-status--anunciada { background: #fff6dc; color: #8a5a00; border-color: rgba(184, 134, 11, 0.3); }
+.ingressos-status--aberta { background: #e3f8ec; color: #00703c; border-color: rgba(0, 166, 81, 0.35); }
+.ingressos-status--aberta .ingressos-status__ponto { animation: matchdayDot 1.6s ease-out infinite; box-shadow: 0 0 0 0 rgba(0, 166, 81, 0.6); }
+.ingressos-status--esgotada { background: #fde8ea; color: #a30d1c; border-color: rgba(200, 16, 46, 0.3); }
+.ingressos-card__resumo { margin: 0.7rem 0 0; font-size: 0.9rem; line-height: 1.45; color: var(--ink-soft, #152820); }
+
+.ingressos-jogo {
+  margin-top: 0.85rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #006437, #004d2c);
+  color: #fff;
+}
+.ingressos-jogo__rotulo {
+  margin: 0;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+.ingressos-jogo__nome { margin: 0.15rem 0 0.6rem; font-size: 1.2rem; font-weight: 800; }
+.ingressos-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 0;
+}
+.ingressos-meta > div {
+  padding: 0.45rem 0.55rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.ingressos-meta__largo { grid-column: 1 / -1; }
+.ingressos-meta dt { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(255, 255, 255, 0.72); }
+.ingressos-meta dd { margin: 0.1rem 0 0; font-size: 0.88rem; font-weight: 700; }
+
+.ingressos-bloco { margin-top: 0.95rem; }
+.ingressos-bloco__titulo {
+  margin: 0 0 0.45rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #006437;
+}
+.ingressos-vazio {
+  margin: 0;
+  padding: 0.7rem 0.8rem;
+  border-radius: 12px;
+  background: #f4f8f5;
+  border: 1px dashed rgba(0, 100, 55, 0.28);
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--muted, #3d4f45);
+}
+.ingressos-details { margin-top: 0.5rem; }
+.ingressos-details summary { cursor: pointer; font-size: 0.82rem; font-weight: 700; color: #006437; padding: 0.3rem 0; }
+.ingressos-cron { list-style: none; margin: 0.4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+.ingressos-cron li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.1rem 0.6rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 12px;
+  background: #f7faf8;
+  border: 1px solid rgba(0, 77, 42, 0.1);
+}
+.ingressos-cron--historico li { opacity: 0.9; }
+.ingressos-cron__etapa { font-weight: 800; font-size: 0.86rem; color: #004d2c; }
+.ingressos-cron__quando { font-weight: 700; font-size: 0.82rem; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; }
+.ingressos-cron__publico { grid-column: 1 / -1; font-size: 0.78rem; color: var(--muted, #3d4f45); line-height: 1.4; }
+.ingressos-cron__geral { background: #e3f8ec !important; border-color: rgba(0, 166, 81, 0.3) !important; }
+
+.ingressos-tabela-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid rgba(0, 77, 42, 0.12); }
+.ingressos-tabela { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+.ingressos-tabela th, .ingressos-tabela td { padding: 0.5rem 0.65rem; text-align: left; }
+.ingressos-tabela th { background: #006437; color: #fff; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.ingressos-tabela td:not(:first-child), .ingressos-tabela th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.ingressos-tabela tbody tr:nth-child(even) { background: #f4f8f5; }
+
+.ingressos-regras { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
+.ingressos-regras li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 12px;
+  background: #f7faf8;
+  border-left: 3px solid #006437;
+}
+.ingressos-regras strong { font-size: 0.86rem; color: #004d2c; }
+.ingressos-regras span { font-size: 0.82rem; line-height: 1.45; color: var(--ink-soft, #152820); }
+
+.ingressos-proximos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.ingressos-proximos li { display: flex; align-items: center; gap: 0.7rem; padding: 0.45rem 0.6rem; border-radius: 10px; background: #f7faf8; }
+.ingressos-proximos__data {
+  flex-shrink: 0;
+  min-width: 5.6rem;
+  text-align: center;
+  padding: 0.25rem 0.4rem;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid rgba(0, 100, 55, 0.2);
+  font-weight: 800;
+  font-size: 0.78rem;
+  color: #006437;
+  font-variant-numeric: tabular-nums;
+}
+.ingressos-proximos__jogo { display: flex; flex-direction: column; font-weight: 700; font-size: 0.88rem; }
+.ingressos-proximos__jogo small { font-weight: 500; font-size: 0.74rem; color: var(--muted, #3d4f45); }
+
+.ingressos-notif {
+  padding: 0.75rem 0.85rem;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f3fbf6, #e9f6ee);
+  border: 1px solid rgba(0, 166, 81, 0.22);
+}
+.ingressos-notif__texto { margin: 0 0 0.55rem; font-size: 0.84rem; line-height: 1.45; color: var(--ink-soft, #152820); }
+.ingressos-notif__aviso { margin: 0.5rem 0 0; font-size: 0.8rem; font-weight: 700; color: #006437; }
+.ingressos-acoes { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ingressos-acoes--links { margin-top: 0.95rem; }
+.ingressos-acoes .btn { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; font-size: 0.84rem; }
+.ingressos-btn-sec {
+  background: #fff;
+  color: #006437;
+  border: 1.5px solid rgba(0, 100, 55, 0.35);
+}
+.ingressos-notif .btn.ghost { color: var(--muted, #3d4f45); }
+.ingressos-rodape {
+  margin-top: 0.85rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(0, 77, 42, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.72rem;
+  color: var(--muted-quiet, #4a5c52);
+}
+.ingressos-rodape a { color: #006437; }
+@media (prefers-reduced-motion: reduce) {
+  .ingressos-banner { animation: none; }
+}
