@@ -1,0 +1,172 @@
+{
+  "_sobre": "Dados de ingressos do Palmeiras Hub. A rotina diária atualiza este arquivo com o que o site oficial (palmeiras.com.br/ingressos e notícias de ingressos) publicar. Nunca preencher jogo, data, horário ou preço sem fonte oficial. Campos sem informação oficial ficam null ou lista vazia.",
+  "_status_validos": [
+    "aberta",
+    "anunciada",
+    "esgotada",
+    "aguardando"
+  ],
+  "_legenda_status": {
+    "aberta": "Venda para o público geral aberta agora",
+    "anunciada": "Palmeiras anunciou a venda e o cronograma, mas a venda geral ainda não abriu",
+    "esgotada": "Ingressos esgotados para o jogo",
+    "aguardando": "Sem venda anunciada no momento para o próximo jogo como mandante"
+  },
+  "status": "aguardando",
+  "jogo": "Palmeiras x Santos",
+  "competicao": "Campeonato Paulista, 2ª rodada",
+  "data_jogo": "13/01/2027",
+  "horario_jogo": null,
+  "estadio": null,
+  "abertura_publico_geral": null,
+  "link_compra": "https://www.ingressospalmeiras.com.br",
+  "link_oficial": "https://www.palmeiras.com.br/ingressos/",
+  "resumo": "Sem venda de ingressos anunciada no momento. O próximo jogo do Palmeiras como mandante listado pelo site oficial é contra o Santos, em 13/01/2027, pelo Paulista, com horário e estádio ainda a definir.",
+  "atualizado_em": "2026-12-21T12:20:00-03:00",
+  "fontes": [
+    {
+      "titulo": "Página oficial de ingressos do Palmeiras",
+      "url": "https://www.palmeiras.com.br/ingressos/",
+      "consultado_em": "2026-12-21"
+    },
+    {
+      "titulo": "Última notícia oficial de venda de ingressos do time principal (Coritiba, 29/11/2026)",
+      "url": "https://palmeiras.com.br/noticias/ingressos-para-jogo-contra-coritiba-no-nubank-parque-havera-setores-com-visibilidade-parcial/",
+      "consultado_em": "2026-12-21"
+    }
+  ],
+  "cronograma": {
+    "publicado": false,
+    "observacao": "O Palmeiras ainda não divulgou o cronograma de venda para o próximo jogo como mandante. A página oficial de ingressos ainda mostra o cronograma da pré-venda Avanti do jogo contra o Coritiba (29 e 30/11/2026), que já passou.",
+    "pre_venda_avanti": [],
+    "venda_publico_geral": null,
+    "ultimo_cronograma_publicado": {
+      "referencia": "Palmeiras x Coritiba, 02/12/2026, Brasileirão, 38ª rodada",
+      "fonte": "https://www.palmeiras.com.br/ingressos/",
+      "etapas": [
+        {
+          "etapa": "1ª Pré-venda",
+          "inicio": "29/11/2026 12h",
+          "publico": "Sócios 5 estrelas (10 a 9 pontos), sócios do Plano Diamante, associados do clube de qualquer plano Avanti (exceto Verde) e Sócios do Interior dos planos Diamante, Platina, Ouro, Prata Superior ou Prata"
+        },
+        {
+          "etapa": "2ª Pré-venda",
+          "inicio": "29/11/2026 14h",
+          "publico": "Sócios 4 estrelas (8 a 7 pontos), sócios do Plano Platina e sócios do Plano Especial (Sócio do Interior)"
+        },
+        {
+          "etapa": "3ª Pré-venda",
+          "inicio": "29/11/2026 16h",
+          "publico": "Sócios 3 estrelas (6 a 5 pontos) e sócios do Plano Ouro"
+        },
+        {
+          "etapa": "4ª Pré-venda",
+          "inicio": "30/11/2026 10h",
+          "publico": "Sócios 2 estrelas (4 a 3 pontos) e sócios do Plano Prata Superior"
+        },
+        {
+          "etapa": "5ª Pré-venda",
+          "inicio": "30/11/2026 13h",
+          "publico": "Sócios 1 estrela (2 a 1 ponto) e sócios do Plano Prata"
+        },
+        {
+          "etapa": "6ª Pré-venda",
+          "inicio": "30/11/2026 16h",
+          "publico": "Todos os sócios"
+        }
+      ],
+      "venda_publico_geral": "01/12/2026 10h (conforme notícia oficial de 29/11/2026)"
+    }
+  },
+  "setores_valores": {
+    "divulgados": false,
+    "mensagem": "Aguardando divulgação de setores e valores pelo Palmeiras",
+    "itens": []
+  },
+  "regras": [
+    {
+      "titulo": "Cadastro e reconhecimento facial",
+      "texto": "O cadastro é feito no site ingressospalmeiras.com.br, com dados iguais aos do documento pessoal, validados junto à Receita Federal. O acesso ao Nubank Parque acontece somente pelo sistema de reconhecimento facial.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Limite por torcedor",
+      "texto": "Por segurança e controle de acesso, o torcedor que tiver ingresso emitido para qualquer setor não pode ter outro ingresso atribuído a ele para a mesma partida, inclusive setores Premium, por compra ou convite. Na pré-venda Avanti, o máximo é de 1 assento por sócio.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Meia-entrada",
+      "texto": "Quem tem direito à meia-entrada precisa comprovar o benefício, de forma exclusivamente virtual, antes da compra.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Pré-venda Avanti",
+      "texto": "Todos os sócios adimplentes podem comprar na pré-venda Avanti, com acesso priorizado por plano e rating (estrelas).",
+      "fonte": "Página oficial de ingressos"
+    },
+    {
+      "titulo": "Cancelamento",
+      "texto": "Cancelamentos de compras virtuais só podem ser pedidos em até 7 dias corridos após a compra, desde que não passe de 24 horas antes do início da partida.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Crianças de colo",
+      "texto": "Pela Lei Estadual nº 18.159/25, crianças de colo de até 2 anos incompletos entram gratuitamente, no colo do responsável com ingresso, limitado a uma criança por responsável.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Pagamento",
+      "texto": "Pagamento por débito, crédito ou PIX. Quem paga com o cartão de crédito Palmeiras Pay recebe 10% de cashback, limitado a R$ 20,00, em jogos como mandante.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    },
+    {
+      "titulo": "Fila virtual",
+      "texto": "Em jogos de alta procura, o site usa fila virtual para organizar a compra.",
+      "fonte": "Notícia oficial de ingressos de 29/11/2026"
+    }
+  ],
+  "proximos_mandante": [
+    {
+      "jogo": "Palmeiras x Santos",
+      "competicao": "Paulista, 2ª rodada",
+      "data": "13/01/2027",
+      "horario": null,
+      "estadio": null
+    },
+    {
+      "jogo": "Palmeiras x Ferroviária",
+      "competicao": "Paulista",
+      "data": "24/01/2027",
+      "horario": null,
+      "estadio": null
+    },
+    {
+      "jogo": "Palmeiras x Fortaleza",
+      "competicao": "Brasileirão Série A 2027",
+      "data": "27/01/2027",
+      "horario": null,
+      "estadio": "Nubank Parque"
+    },
+    {
+      "jogo": "Palmeiras x Corinthians",
+      "competicao": "Paulista",
+      "data": "31/01/2027",
+      "horario": null,
+      "estadio": null
+    },
+    {
+      "jogo": "Palmeiras x Red Bull Bragantino",
+      "competicao": "Paulista",
+      "data": "14/02/2027",
+      "horario": null,
+      "estadio": null
+    },
+    {
+      "jogo": "Palmeiras x Boca Juniors-ARG",
+      "competicao": "Recopa Sul-Americana 2027",
+      "data": "25/02/2027",
+      "horario": "21h30",
+      "estadio": "Nubank Parque"
+    }
+  ]
+}
